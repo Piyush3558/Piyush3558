@@ -238,7 +238,7 @@ languages_spoken: [English, Hindi]
 
 <br/>
 
-> A responsive weather application that fetches real-time weather data for any location using third-party API integration.
+> A responsive weather application that fetches real-time weather data for any location using third-party API integration. [View the Chill Cast source code](https://github.com/Piyush3558/Chill-Cast).
 
 **Tech Stack:** HTML, CSS, JavaScript, Kotlin, REST API, OpenWeatherMap
 
