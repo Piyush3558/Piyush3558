@@ -374,13 +374,13 @@ languages_spoken: [English, Hindi]
 </tr>
 <tr>
   <td align="center"><strong>411</strong></td>
-  <td align="center"><strong>283</strong></td>
+  <td align="center"><strong>296</strong></td>
   <td align="center"><strong>14</strong></td>
   <td align="center"><strong>10</strong> (8 public + 2 private)</td>
 </tr>
 </table>
 
-<sub>Last synced Dec 2, 2026, 10:51 AM UTC · Public and private default branches · Updated automatically every hour</sub>
+<sub>Last synced Dec 3, 2026, 1:03 AM UTC · Public and private default branches · Updated automatically every hour</sub>
 
 <details open>
 <summary><strong>Latest authored and co-authored commit history</strong></summary>
@@ -392,6 +392,97 @@ languages_spoken: [English, Hindi]
   <th>Credit</th>
   <th>Commit</th>
   <th>Message</th>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td><a href="https://github.com/Piyush3558/IN.N.O.V8">Piyush3558/IN.N.O.V8</a></td>
+  <td>Authored</td>
+  <td><a href="https://github.com/Piyush3558/IN.N.O.V8/commit/e7399dfe9df8f0d6d19a4369bc3e7802620ddb58"><code>e7399df</code></a></td>
+  <td>Merge pull request #3 from Piyush3558/fix/windows-whisper-overrides</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td><a href="https://github.com/Piyush3558/IN.N.O.V8">Piyush3558/IN.N.O.V8</a></td>
+  <td>Authored</td>
+  <td><a href="https://github.com/Piyush3558/IN.N.O.V8/commit/bd20c29bbda88dc842c7bc4a33c1c9f6d1515dc2"><code>bd20c29</code></a></td>
+  <td>Remove environment variable settings for Jarvis</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast">Piyush3558/Chill-Cast</a></td>
+  <td>Authored</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/30cd4ce4f445c8fc0e1c5b79f1d12c98933b9a7b"><code>30cd4ce</code></a></td>
+  <td>Merge pull request #5 from Piyush3558/fix/chill-cast-wind-speed-units</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast">Piyush3558/Chill-Cast</a></td>
+  <td>Authored</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/13757195bb55adcee3acbc3b6420732fd9448298"><code>1375719</code></a></td>
+  <td>Change wind speed unit to meters per second</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast">Piyush3558/Chill-Cast</a></td>
+  <td>Authored</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/68a48528364d2d8626596eb21ab6b34cf95fd15c"><code>68a4852</code></a></td>
+  <td>Merge pull request #4 from Piyush3558/fix/chill-cast-city-query</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast">Piyush3558/Chill-Cast</a></td>
+  <td>Authored</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/87aa740fbc9d2658f25a9661b0dcc8e7f51ff90c"><code>87aa740</code></a></td>
+  <td>Refactor weatherTask to accept city input</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast">Piyush3558/Chill-Cast</a></td>
+  <td>Authored</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/a21ceca01af75b5b186d405628859f42a077f0d8"><code>a21ceca</code></a></td>
+  <td>Merge pull request #3 from Piyush3558/docs/chill-cast-android-setup</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast">Piyush3558/Chill-Cast</a></td>
+  <td>Authored</td>
+  <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/6bf4a8f22f104dc0d8cea7b368e466d0daa1ccd5"><code>6bf4a8f</code></a></td>
+  <td>docs: correct Chill Cast Android setup instructions</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td><a href="https://github.com/Piyush3558/Piyush3558">Piyush3558/Piyush3558</a></td>
+  <td>Authored</td>
+  <td><a href="https://github.com/Piyush3558/Piyush3558/commit/9d88a110432a790f2243d99dbfa644011a338669"><code>9d88a11</code></a></td>
+  <td>Update README with source code link</td>
+</tr>
+<tr>
+  <td>2026-12-02</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
 </tr>
 <tr>
   <td>2026-12-02</td>
@@ -582,97 +673,6 @@ languages_spoken: [English, Hindi]
   <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/f69dad226ad7db17b56291d8c4fc88b5d448264b"><code>f69dad2</code></a></td>
   <td>Fixed Mobile Viewing css</td>
 </tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558">Piyush3558/Piyush3558</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558/commit/8229872e78df1d56d5d71bbb286d59986e1131ee"><code>8229872</code></a></td>
-  <td>fix: show language percentages only</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558">Piyush3558/Piyush3558</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558/commit/f71e489adf9e4c41c42600196df5ec4d76187c46"><code>f71e489</code></a></td>
-  <td>fix: restore compact language statistics layout</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558">Piyush3558/Piyush3558</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558/commit/486a74f28516fa454757bf6ebbc8aad2d79a2df8"><code>486a74f</code></a></td>
-  <td>feat: sync repository language statistics</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558">Piyush3558/Piyush3558</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558/commit/5dfb87c4dabfb49f0cddecbb7a67f041cbc817ea"><code>5dfb87c</code></a></td>
-  <td>feat: sync commit history across all repositories</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558">Piyush3558/Piyush3558</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558/commit/a7588027db48cb3c24aadc3312cab212f007c2e0"><code>a758802</code></a></td>
-  <td>fix: restore all-time commit total</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558">Piyush3558/Piyush3558</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/Piyush3558/commit/91088e2a7a50f5973e256c0b60e7ff44ecf82549"><code>91088e2</code></a></td>
-  <td>feat: sync profile co-authored history</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/7f08ef7e52bee88b2caaacc1039a35d2a21f6b5b"><code>7f08ef7</code></a></td>
-  <td>Refresh project README</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/db82a9cc4976135fa49632e18a2226f381fd95a6"><code>db82a9c</code></a></td>
-  <td>Add UFI Filters favicon</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/fd2be1446707a0b1ef32197f8681251232420445"><code>fd2be14</code></a></td>
-  <td>Sync Render secrets from GitHub Actions</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/c20f88ecb5285ab83d69dd45946f168caffacd4a"><code>c20f88e</code></a></td>
-  <td>Allow gated manual deployments</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/44df26893d626cf207d9878dea2fe19576a5627d"><code>44df268</code></a></td>
-  <td>Fix Render monorepo backend startup</td>
-</tr>
-<tr>
-  <td>2026-10-29</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/a52beea8c17303a917338dfa4200c84984b78d6a"><code>a52beea</code></a></td>
-  <td>Add secure frontend and backend deployment pipelines</td>
-</tr>
-<tr>
-  <td>2026-10-28</td>
-  <td><a href="https://github.com/Piyush3558/LINE-PULSE">Piyush3558/LINE-PULSE</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/LINE-PULSE/commit/bda974f39e0494da526cfd522a25b73b123f83c6"><code>bda974f</code></a></td>
-  <td>Add Line Pulse collector, dashboard, and setup documentation</td>
-</tr>
 </table>
 </details>
 
@@ -705,11 +705,11 @@ languages_spoken: [English, Hindi]
 
 <!-- LIVE_LANGUAGES:START -->
 
-> 📊 *Automatically synchronized daily from GitHub Linguist across 9 accessible public and private repositories.*
+> 📊 *Automatically synchronized daily from GitHub Linguist across 10 accessible public and private repositories.*
 
 ```text
-JavaScript  [##################  ]   90.2%
-CSS         [#                   ]    4.7%
+JavaScript  [##################  ]   90.0%
+CSS         [#                   ]    5.0%
 TypeScript  [#                   ]    1.9%
 HTML        [#                   ]    1.7%
 Python      [#                   ]    0.8%
