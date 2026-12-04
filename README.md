@@ -374,13 +374,13 @@ languages_spoken: [English, Hindi]
 </tr>
 <tr>
   <td align="center"><strong>411</strong></td>
-  <td align="center"><strong>296</strong></td>
+  <td align="center"><strong>298</strong></td>
   <td align="center"><strong>14</strong></td>
   <td align="center"><strong>10</strong> (8 public + 2 private)</td>
 </tr>
 </table>
 
-<sub>Last synced Dec 3, 2026, 1:03 AM UTC · Public and private default branches · Updated automatically every hour</sub>
+<sub>Last synced Dec 4, 2026, 8:36 AM UTC · Public and private default branches · Updated automatically every hour</sub>
 
 <details open>
 <summary><strong>Latest authored and co-authored commit history</strong></summary>
@@ -392,6 +392,20 @@ languages_spoken: [English, Hindi]
   <th>Credit</th>
   <th>Commit</th>
   <th>Message</th>
+</tr>
+<tr>
+  <td>2026-12-04</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
+</tr>
+<tr>
+  <td>2026-12-04</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
 </tr>
 <tr>
   <td>2026-12-02</td>
@@ -658,20 +672,6 @@ languages_spoken: [English, Hindi]
   <td>Authored</td>
   <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/65f60ebe4c95bf3f06815577e089c66e2041423d"><code>65f60eb</code></a></td>
   <td>Merge pull request #12 from Piyush3558/demo-live</td>
-</tr>
-<tr>
-  <td>2026-10-30</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/a85227f51504a080b1dfe8e1af026afa82ecba14"><code>a85227f</code></a></td>
-  <td>Fixed Mobile Viewing CSS</td>
-</tr>
-<tr>
-  <td>2026-10-30</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/f69dad226ad7db17b56291d8c4fc88b5d448264b"><code>f69dad2</code></a></td>
-  <td>Fixed Mobile Viewing css</td>
 </tr>
 </table>
 </details>
