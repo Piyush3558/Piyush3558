@@ -374,13 +374,13 @@ languages_spoken: [English, Hindi]
 </tr>
 <tr>
   <td align="center"><strong>411</strong></td>
-  <td align="center"><strong>298</strong></td>
+  <td align="center"><strong>299</strong></td>
   <td align="center"><strong>14</strong></td>
   <td align="center"><strong>10</strong> (8 public + 2 private)</td>
 </tr>
 </table>
 
-<sub>Last synced Dec 4, 2026, 8:36 AM UTC · Public and private default branches · Updated automatically every hour</sub>
+<sub>Last synced Dec 7, 2026, 12:03 PM UTC · Public and private default branches · Updated automatically every hour</sub>
 
 <details open>
 <summary><strong>Latest authored and co-authored commit history</strong></summary>
@@ -392,6 +392,13 @@ languages_spoken: [English, Hindi]
   <th>Credit</th>
   <th>Commit</th>
   <th>Message</th>
+</tr>
+<tr>
+  <td>2026-12-07</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
 </tr>
 <tr>
   <td>2026-12-04</td>
@@ -666,13 +673,6 @@ languages_spoken: [English, Hindi]
   <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/0779f1bdb199f9e41ccc90cfe2561d66b1fcaf10"><code>0779f1b</code></a></td>
   <td> Header Bar Fixed In Admin</td>
 </tr>
-<tr>
-  <td>2026-10-30</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/65f60ebe4c95bf3f06815577e089c66e2041423d"><code>65f60eb</code></a></td>
-  <td>Merge pull request #12 from Piyush3558/demo-live</td>
-</tr>
 </table>
 </details>
 
@@ -708,7 +708,7 @@ languages_spoken: [English, Hindi]
 > 📊 *Automatically synchronized daily from GitHub Linguist across 10 accessible public and private repositories.*
 
 ```text
-JavaScript  [##################  ]   90.0%
+JavaScript  [##################  ]   89.9%
 CSS         [#                   ]    5.0%
 TypeScript  [#                   ]    1.9%
 HTML        [#                   ]    1.7%
