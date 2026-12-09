@@ -374,13 +374,13 @@ languages_spoken: [English, Hindi]
 </tr>
 <tr>
   <td align="center"><strong>411</strong></td>
-  <td align="center"><strong>299</strong></td>
+  <td align="center"><strong>303</strong></td>
   <td align="center"><strong>14</strong></td>
-  <td align="center"><strong>10</strong> (8 public + 2 private)</td>
+  <td align="center"><strong>11</strong> (8 public + 3 private)</td>
 </tr>
 </table>
 
-<sub>Last synced Dec 7, 2026, 12:03 PM UTC · Public and private default branches · Updated automatically every hour</sub>
+<sub>Last synced Dec 9, 2026, 3:28 PM UTC · Public and private default branches · Updated automatically every hour</sub>
 
 <details open>
 <summary><strong>Latest authored and co-authored commit history</strong></summary>
@@ -392,6 +392,34 @@ languages_spoken: [English, Hindi]
   <th>Credit</th>
   <th>Commit</th>
   <th>Message</th>
+</tr>
+<tr>
+  <td>2026-12-09</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
+</tr>
+<tr>
+  <td>2026-12-09</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
+</tr>
+<tr>
+  <td>2026-12-09</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
+</tr>
+<tr>
+  <td>2026-12-09</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
 </tr>
 <tr>
   <td>2026-12-07</td>
@@ -645,34 +673,6 @@ languages_spoken: [English, Hindi]
   <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/e72de7602f3e9f793b67d7407e639d7d95928803"><code>e72de76</code></a></td>
   <td>Add Capacitor Android application</td>
 </tr>
-<tr>
-  <td>2026-10-30</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/17c7d0a2b10427e863ad0d1c5ab6152078a028d6"><code>17c7d0a</code></a></td>
-  <td>Merge pull request #13 from Piyush3558/demo-live</td>
-</tr>
-<tr>
-  <td>2026-10-30</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/4ec0c2827044745a12c8ffdc3f345d0437f25ad7"><code>4ec0c28</code></a></td>
-  <td>Haptic FeedBack Added</td>
-</tr>
-<tr>
-  <td>2026-10-30</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/67bb2ef64ab334858419dbbf188247d868c922b5"><code>67bb2ef</code></a></td>
-  <td> Header Bar Fixed In Security,Employee</td>
-</tr>
-<tr>
-  <td>2026-10-30</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM">Piyush3558/GATE-ENTRY-SYSTEM</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/GATE-ENTRY-SYSTEM/commit/0779f1bdb199f9e41ccc90cfe2561d66b1fcaf10"><code>0779f1b</code></a></td>
-  <td> Header Bar Fixed In Admin</td>
-</tr>
 </table>
 </details>
 
@@ -705,11 +705,11 @@ languages_spoken: [English, Hindi]
 
 <!-- LIVE_LANGUAGES:START -->
 
-> 📊 *Automatically synchronized daily from GitHub Linguist across 10 accessible public and private repositories.*
+> 📊 *Automatically synchronized daily from GitHub Linguist across 11 accessible public and private repositories.*
 
 ```text
 JavaScript  [##################  ]   89.9%
-CSS         [#                   ]    5.0%
+CSS         [#                   ]    5.1%
 TypeScript  [#                   ]    1.9%
 HTML        [#                   ]    1.7%
 Python      [#                   ]    0.8%
