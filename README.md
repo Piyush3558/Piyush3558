@@ -708,12 +708,12 @@ languages_spoken: [English, Hindi]
 > 📊 *Automatically synchronized daily from GitHub Linguist across 11 accessible public and private repositories.*
 
 ```text
-JavaScript  [##################  ]   89.9%
-CSS         [#                   ]    5.1%
+JavaScript  [##################  ]   89.7%
+CSS         [#                   ]    5.2%
 TypeScript  [#                   ]    1.9%
 HTML        [#                   ]    1.7%
 Python      [#                   ]    0.7%
-PLpgSQL     [#                   ]    0.3%
+PLpgSQL     [#                   ]    0.4%
 PowerShell  [#                   ]    0.2%
 Shell       [#                   ]    0.1%
 Kotlin      [#                   ]    0.1%
