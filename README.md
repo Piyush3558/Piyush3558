@@ -374,13 +374,13 @@ languages_spoken: [English, Hindi]
 </tr>
 <tr>
   <td align="center"><strong>411</strong></td>
-  <td align="center"><strong>325</strong></td>
+  <td align="center"><strong>329</strong></td>
   <td align="center"><strong>14</strong></td>
   <td align="center"><strong>11</strong> (8 public + 3 private)</td>
 </tr>
 </table>
 
-<sub>Last synced Dec 17, 2026, 4:32 PM UTC · Public and private default branches · Updated automatically every hour</sub>
+<sub>Last synced Dec 18, 2026, 1:51 PM UTC · Public and private default branches · Updated automatically every hour</sub>
 
 <details open>
 <summary><strong>Latest authored and co-authored commit history</strong></summary>
@@ -392,6 +392,34 @@ languages_spoken: [English, Hindi]
   <th>Credit</th>
   <th>Commit</th>
   <th>Message</th>
+</tr>
+<tr>
+  <td>2026-12-18</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
+</tr>
+<tr>
+  <td>2026-12-18</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
+</tr>
+<tr>
+  <td>2026-12-18</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
+</tr>
+<tr>
+  <td>2026-12-18</td>
+  <td>🔒 Private repository</td>
+  <td>Authored</td>
+  <td>Private commit</td>
+  <td>Private contribution details hidden</td>
 </tr>
 <tr>
   <td>2026-12-17</td>
@@ -644,34 +672,6 @@ languages_spoken: [English, Hindi]
   <td>Authored</td>
   <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/13757195bb55adcee3acbc3b6420732fd9448298"><code>1375719</code></a></td>
   <td>Change wind speed unit to meters per second</td>
-</tr>
-<tr>
-  <td>2026-12-02</td>
-  <td><a href="https://github.com/Piyush3558/Chill-Cast">Piyush3558/Chill-Cast</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/68a48528364d2d8626596eb21ab6b34cf95fd15c"><code>68a4852</code></a></td>
-  <td>Merge pull request #4 from Piyush3558/fix/chill-cast-city-query</td>
-</tr>
-<tr>
-  <td>2026-12-02</td>
-  <td><a href="https://github.com/Piyush3558/Chill-Cast">Piyush3558/Chill-Cast</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/87aa740fbc9d2658f25a9661b0dcc8e7f51ff90c"><code>87aa740</code></a></td>
-  <td>Refactor weatherTask to accept city input</td>
-</tr>
-<tr>
-  <td>2026-12-02</td>
-  <td><a href="https://github.com/Piyush3558/Chill-Cast">Piyush3558/Chill-Cast</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/a21ceca01af75b5b186d405628859f42a077f0d8"><code>a21ceca</code></a></td>
-  <td>Merge pull request #3 from Piyush3558/docs/chill-cast-android-setup</td>
-</tr>
-<tr>
-  <td>2026-12-02</td>
-  <td><a href="https://github.com/Piyush3558/Chill-Cast">Piyush3558/Chill-Cast</a></td>
-  <td>Authored</td>
-  <td><a href="https://github.com/Piyush3558/Chill-Cast/commit/6bf4a8f22f104dc0d8cea7b368e466d0daa1ccd5"><code>6bf4a8f</code></a></td>
-  <td>docs: correct Chill Cast Android setup instructions</td>
 </tr>
 </table>
 </details>
