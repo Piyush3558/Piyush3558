@@ -708,7 +708,7 @@ languages_spoken: [English, Hindi]
 > 📊 *Automatically synchronized daily from GitHub Linguist across 11 accessible public and private repositories.*
 
 ```text
-JavaScript  [##################  ]   89.6%
+JavaScript  [##################  ]   89.7%
 CSS         [#                   ]    5.3%
 TypeScript  [#                   ]    1.8%
 HTML        [#                   ]    1.6%
